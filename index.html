@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="only light">
   <meta name="theme-color" content="#ffffff">
   <title>윤정 · 포트폴리오</title>
-  <link rel="preload" href="./assets/fonts/PretendardPortfolio.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./profile.css?v=58">
+  <link rel="preload" href="./assets/fonts/PretendardPortfolio-00a746b1f9.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./profile.css?v=66">
   <script src="./skill-tips.js" defer></script>
   <script src="./project-demos.js?v=4" defer></script>
   <link rel="icon" href="data:,">
@@ -131,9 +131,9 @@
         <li>
           <details class="skill-detail" name="skill-tips">
             <summary aria-describedby="tip-algorithm">
-              <img class="skill-icon" src="./assets/skills/platinum-iv.svg" alt="백준 플래티넘 IV" width="44" height="44" decoding="async">
+              <img class="skill-icon" src="./assets/skills/platinum-v.svg" alt="백준 플래티넘 V" width="44" height="44" decoding="async">
               <span class="skill-name" lang="en">Algorithm</span>
-              <span class="rank" lang="en">Boj P4</span>
+              <span class="rank" lang="en">Boj P5</span>
             </summary>
             <ul class="skill-tip" id="tip-algorithm">
               <li>입력 크기와 시간 복잡도를 고려한 자료구조 선택</li>
@@ -180,8 +180,9 @@
               <div class="service-walkthrough">
                 <section>
                   <div>
-                    <h5 class="intro-heading">상담 요약</h5>
-                    <p class="detail-text">고객과 문자, 전화, 미팅을 진행한 기록을 자동으로 요약하고 정리합니다, 약속 후보나 업무 후보를 확인 해서 <strong>실제 워크플로우를 AX</strong> 할수 있도록 돕습니다.</p>
+                    <h5 class="intro-heading case-heading">현장 요구를 제품으로 연결</h5>
+                    <p class="detail-text"><strong>문제:</strong> 설계사에게 실제로 필요한 기능을 먼저 파악해야 했습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> 현장 방문·설문·영업팀 파일럿으로 요구를 확인하고, <strong>상담 정리·팀 관리·보고서 기능에 반영</strong>했습니다.</p>
                   </div>
                   <figure class="demo-media">
                     <video muted loop playsinline controls preload="none" width="960" height="540" poster="./assets/projects/baro/call-demo-poster.webp" aria-label="바로영업 상담 요약 시연">
@@ -192,8 +193,9 @@
                 </section>
                 <section>
                   <div>
-                    <h5 class="intro-heading">웹에서 단체 문자 보내기</h5>
-                    <p class="detail-text">고객과의 약속이나 다양한 조건에 따라 웹에서 단체 문자를 보낼 수 있고, 이를 <strong>자동화</strong> 하는 기능을 통해 후속 연락 관리를 돕습니다</p>
+                    <h5 class="intro-heading case-heading">본인 번호로 후속 연락 자동화</h5>
+                    <p class="detail-text"><strong>문제:</strong> 고객별 후속 연락을 설계사가 직접 챙기고 반복 발송해야 했습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> 규칙 기반 스케줄러와 FCM 단말 연동으로, 설정한 조건과 시점에 <strong>본인 SIM으로 문자를 발송</strong>하도록 구현했습니다.</p>
                   </div>
                   <figure class="demo-media">
                     <video muted loop playsinline controls preload="none" width="960" height="480" poster="./assets/projects/baro/message-demo-poster.webp" aria-label="바로영업 고객 관리 웹의 단체 문자 발송 시연">
@@ -274,28 +276,12 @@
           <div class="detail-layout">
             <section class="detail-section" id="soomgil-intro">
               <h4>프로젝트 상세 소개</h4>
-              <dl class="intro-facts">
-                <div><dt>개발 인원</dt><dd>3명</dd></div>
-                <div><dt>플랫폼</dt><dd>웹</dd></div>
-                <div><dt>참가 부문</dt><dd>2026 관광데이터 활용 공모전 · 웹앱 개발</dd></div>
-              </dl>
               <div class="service-walkthrough">
                 <section>
                   <div>
-                    <h5 class="intro-heading">취향에 맞는 여행지 추천</h5>
-                    <p class="detail-text">여행지 카드를 넘기며 ‘좋아요’, ‘슈퍼라이크’, ‘다음에’를 선택합니다. 장소의 태그와 선택 기록으로 각자의 취향을 학습하고, <strong>일행의 선호를 종합해 함께 갈 여행지를 추천</strong>합니다.</p>
-                  </div>
-                  <figure class="demo-media walkthrough-media">
-                    <video muted loop playsinline controls preload="none" width="960" height="600" poster="./assets/projects/soomgil/swipe-poster.webp" aria-label="숨길에서 여행지 카드를 넘기며 취향을 선택하는 시연">
-                      <source src="./assets/projects/soomgil/swipe-demo.mp4" type="video/mp4">
-                      <a href="./assets/projects/soomgil/swipe-demo.mp4">여행 취향 선택 시연 열기</a>
-                    </video>
-                  </figure>
-                </section>
-                <section>
-                  <div>
-                    <h5 class="intro-heading">함께 편집하는 여행 일정</h5>
-                    <p class="detail-text">여행방에서 장소를 추가하거나 방문 순서를 바꾸면 <strong>변경 사항이 일행에게 실시간으로 공유</strong>됩니다. WebSocket으로 같은 여행방의 일정을 동기화해, 같은 지도와 일정표를 보며 경로를 함께 조정할 수 있습니다.</p>
+                    <h5 class="intro-heading case-heading">추천을 실제 일정 변경으로 연결</h5>
+                    <p class="detail-text"><strong>문제:</strong> AI가 추천해도 사용자가 일정과 준비물에 다시 옮겨야 했습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> <strong>AI 도구 호출을 일정·체크리스트 기능에 연결</strong>해 대화로 장소 추가와 준비물 생성을 처리했습니다.</p>
                   </div>
                   <figure class="walkthrough-media">
                     <a href="./assets/projects/soomgil/collaborative-itinerary.png" aria-label="숨길의 공동 일정 편집 화면 크게 보기">
@@ -305,8 +291,9 @@
                 </section>
                 <section>
                   <div>
-                    <h5 class="intro-heading">대화로 일정을 바꾸는 AI 여행 에이전트</h5>
-                    <p class="detail-text">원하는 여행지와 일행의 조건을 말하면 <strong>AI가 도구를 호출해 실제 일정을 변경</strong>합니다. 휠체어 이용이 불가한 것으로 확인된 장소를 제외하거나, 일정에 맞는 준비물을 공동 체크리스트로 만들 수 있습니다.</p>
+                    <h5 class="intro-heading case-heading">AI가 요청과 다른 작업을 실행하는 문제</h5>
+                    <p class="detail-text"><strong>문제:</strong> 장소 삭제나 체크리스트 조회 요청이 추천 추가·새 항목 생성으로 잘못 분류됐습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> 요청 분류를 보정하고, <strong>잘못된 변경이 재발하지 않도록 회귀 테스트</strong>를 추가했습니다.</p>
                   </div>
                   <figure class="walkthrough-media">
                     <a href="./assets/projects/soomgil/ai-checklist.webp" aria-label="숨길 AI 여행 에이전트의 요청과 체크리스트 결과 크게 보기">
@@ -318,7 +305,7 @@
             </section>
             <section class="detail-section role-section" id="soomgil-role" aria-labelledby="soomgil-role-title">
               <h4 id="soomgil-role-title">역할과 기여</h4>
-              <p class="detail-text">3인 팀에서 <strong>AI 여행 에이전트 기획과 개발, 여행기 커뮤니티 백엔드</strong>를 맡았습니다.</p>
+              <p class="detail-text"><strong>AI 여행 에이전트 기획과 개발, 여행기 커뮤니티 백엔드</strong>를 맡았습니다.</p>
               <dl class="detail-fields">
                 <dt>기획</dt>
                 <dd>일행의 취향과 상황을 대화로 전달하면 추천에서 일정 변경, 준비물 정리까지 이어지도록 AI 여행 에이전트를 기획했습니다. 접근성 조건에 따라 장소를 추가·제외하고, 결과를 여행방의 공동 일정과 체크리스트에서 확인할 수 있도록 흐름을 구성했습니다.</dd>
@@ -370,8 +357,9 @@
               <div class="service-walkthrough">
                 <section>
                   <div>
-                    <h5 class="intro-heading">그림에서 특징 추출</h5>
-                    <p class="detail-text">HTP 그림에 맞춰 미세 조정한 YOLOv8로 집·나무·사람 등의 객체를 찾습니다. OpenCV로 검출된 영역의 시각적 특징을 비교하고, <strong>그림에서 관찰할 요소를 정리</strong>합니다.</p>
+                    <h5 class="intro-heading case-heading">손그림을 모델이 학습할 수 있는 데이터로 변환</h5>
+                    <p class="detail-text"><strong>문제:</strong> 그림의 부위별 라벨과 좌표를 모델 학습 형식에 맞춰야 했습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> 원본 주석을 <strong>YOLO 학습 형식으로 변환</strong>하고, 검출 결과를 부위 이름·위치·이미지로 정리했습니다.</p>
                   </div>
                   <figure class="walkthrough-media">
                     <a href="./assets/projects/htp/house-detection.jpg" aria-label="HTP 그림 특징 검출 결과 크게 보기">
@@ -381,8 +369,9 @@
                 </section>
                 <section>
                   <div>
-                    <h5 class="intro-heading">그림과 면담을 연결한 소견 초안</h5>
-                    <p class="detail-text">그림에서 관찰한 특징과 내담자가 질문에 답한 내용을 함께 정리합니다. 두 입력을 연결해 <strong>상담자가 검토할 소견 초안</strong>을 작성하는 과정으로 이어집니다.</p>
+                    <h5 class="intro-heading case-heading">그림 검출에서 면담·소견으로 연결</h5>
+                    <p class="detail-text"><strong>문제:</strong> 검출한 그림 요소와 면담 응답을 함께 소견에 반영해야 했습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> <strong>검출 요소별 질문을 구성</strong>하고, 그림의 구조적 특징과 답변을 소견 초안의 입력으로 연결했습니다.</p>
                   </div>
                   <figure class="walkthrough-media" aria-label="HTP의 그림 분석과 면담 응답을 소견 초안으로 연결하는 처리 흐름">
                     <div class="workflow-diagram">
@@ -439,12 +428,12 @@
           <summary><span class="visually-hidden">아이리드 </span><span class="details-closed">프로젝트 상세</span><span class="details-open">상세 접기</span></summary>
           <div class="detail-layout">
             <section class="detail-section" id="iread-intro">
-              <h4>프로젝트 상세 소개</h4>
               <div class="service-walkthrough">
                 <section>
                   <div>
-                    <h5 class="intro-heading">단어 카드로 문장 만들기</h5>
-                    <p class="detail-text">아동이 Windows 앱에서 단어 카드를 차례로 선택해 <strong>문장을 완성하는 읽기 훈련</strong>을 진행합니다. 교사가 배정한 커리큘럼에 따라 읽기 활동을 이어갈 수 있습니다.</p>
+                    <h5 class="intro-heading case-heading">난독증 아동을 위한 UI / UX</h5>
+                    <p class="detail-text"><strong>문제:</strong> 상담센터 인터뷰 때 난독증 아동이 사용하는 서비스이므로 <strong>글 없이도 모든 기능을 이해할 수 있어야 한다</strong>는 피드백을 받았습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> 글 없이도 이해할 수 있는 UI / UX를 구현하기 위해 기존의 모든 UI / UX를 버리고 전면 수정했습니다. 또한 <strong>STT, TTS, 아이트래킹</strong> 등 다양한 인터랙션을 추가해 글을 읽기 어려운 아동도 상호작용할 수 있도록 개발했습니다.</p>
                   </div>
                   <figure class="demo-media walkthrough-media">
                     <video muted loop playsinline controls preload="none" width="800" height="450" poster="./assets/projects/iread/sentence-assembly-poster.webp" aria-label="아이리드 문장 만들기 훈련 시연">
@@ -455,8 +444,9 @@
                 </section>
                 <section>
                   <div>
-                    <h5 class="intro-heading">읽는 과정을 되짚는 시선 리플레이</h5>
-                    <p class="detail-text">교사는 웹에서 아동의 <strong>시선이 머문 단어와 읽은 순서</strong>를 재생해 볼 수 있습니다. 정답 여부와 읽는 과정을 함께 확인하고, 다음 훈련을 조정하는 데 활용합니다.</p>
+                    <h5 class="intro-heading case-heading">AI 교안 생성 지연을 줄인 비동기 처리</h5>
+                    <p class="detail-text"><strong>문제:</strong> 커리큘럼을 만들어도 교안은 새벽 배치를 기다리거나 훈련마다 수동으로 생성해야 했습니다.</p>
+                    <p class="detail-text"><strong>해결:</strong> <strong>DB 저장이 완료된 직후 백그라운드에서 교안 생성을 시작</strong>하도록 연결했습니다. 교사가 훈련마다 생성 버튼을 누르지 않아도 교안 준비가 시작되도록 개선했습니다.</p>
                   </div>
                   <figure class="demo-media walkthrough-media">
                     <video muted loop playsinline controls preload="none" width="640" height="360" poster="./assets/projects/iread/story-reading-replay-poster.webp" aria-label="아이리드 교수자 웹의 시선 리플레이 시연">
@@ -509,61 +499,21 @@
           <summary><span class="visually-hidden">dib </span><span class="details-closed">프로젝트 상세</span><span class="details-open">상세 접기</span></summary>
           <div class="detail-layout">
             <section class="detail-section" id="dib-intro">
-              <h4>프로젝트 상세 소개</h4>
-              <dl class="intro-facts">
-                <div><dt>개발 기간</dt><dd><time datetime="2026-08-10">2026.08.10</time> ~ <time datetime="2026-09-28">2026.09.28</time></dd></div>
-                <div><dt>개발팀</dt><dd>SSAFY 대전 B101 도파민 · 6명</dd></div>
-                <div><dt>플랫폼</dt><dd>Android 앱 · 관리자 웹</dd></div>
-              </dl>
-              <div class="service-walkthrough">
+              <figure class="architecture-figure">
+                <a href="./assets/projects/dib/system-architecture.png" target="_blank" rel="noopener" aria-label="dib 시스템 아키텍처 원본 크게 보기">
+                  <img src="./assets/projects/dib/system-architecture.webp" srcset="./assets/projects/dib/system-architecture-960.webp 960w, ./assets/projects/dib/system-architecture-1440.webp 1440w, ./assets/projects/dib/system-architecture.webp 2048w" sizes="(max-width: 36rem) calc(100vw - 3rem), (max-width: 65rem) calc(90vw - 2.7rem), 893px" alt="dib 시스템 아키텍처: AWS 네트워크, Kubernetes 백엔드, Redis, PostgreSQL, Kafka, 외부 API와 AI 서버 구성" width="2048" height="1218" loading="lazy" decoding="async">
+                </a>
+              </figure>
+              <div class="case-grid">
                 <section>
-                  <div>
-                    <h5 class="intro-heading">일반 경매와 라이브 입찰</h5>
-                    <p class="detail-text">상품 상세나 판매자의 라이브 방송에서 물건 상태를 확인하고, <strong>구매자가 원하는 금액으로 입찰</strong>합니다. 팀 소개 영상은 일반 경매와 라이브 입찰의 이용 흐름을 애니메이션으로 보여줍니다.</p>
-                  </div>
-                  <figure class="demo-media walkthrough-media">
-                    <video muted loop playsinline controls preload="none" width="960" height="540" poster="./assets/projects/dib/auction-film-poster.webp" aria-label="띱 팀 발표 영상의 일반 경매와 라이브 입찰 소개">
-                      <source src="./assets/projects/dib/auction-film.mp4" type="video/mp4">
-                      <a href="./assets/projects/dib/auction-film.mp4">띱 경매 소개 영상 열기</a>
-                    </video>
-                  </figure>
+                  <h5 class="intro-heading case-heading">분산 환경의 경매 정합성</h5>
+                  <p class="detail-text"><strong>문제:</strong> 여러 서버의 동시 입찰과 마감 처리에서도 일관된 낙찰 결과가 필요했습니다.</p>
+                  <p class="detail-text"><strong>해결:</strong> <strong>분산락·DB 행 잠금</strong>으로 동시 처리를 제어하고, <strong>Outbox·Kafka</strong>로 결제·알림을 비동기 분리했습니다.</p>
                 </section>
                 <section>
-                  <div>
-                    <h5 class="intro-heading">낙찰부터 결제·정산까지</h5>
-                    <p class="detail-text">상품의 현재가와 남은 시간을 확인하고 경매에 참여합니다. 낙찰되면 <strong>결제 안내부터 구매 확정과 판매자 정산까지</strong> 거래 흐름을 이어갈 수 있습니다.</p>
-                  </div>
-                  <figure class="walkthrough-media">
-                    <div class="phone-gallery">
-                      <a href="./assets/projects/dib/auction-detail.webp" aria-label="dib 일반 경매 화면 크게 보기">
-                        <img src="./assets/projects/dib/auction-detail.webp" alt="상품 상태와 현재가, 남은 시간 및 입찰 버튼이 보이는 일반 경매 화면" width="540" height="1200" loading="lazy" decoding="async">
-                        <span>일반 경매</span>
-                      </a>
-                      <a href="./assets/projects/dib/live-bid.webp" aria-label="dib 라이브 입찰 화면 크게 보기">
-                        <img src="./assets/projects/dib/live-bid.webp" alt="판매 방송을 보면서 입찰 금액과 자동 결제 동의를 입력하는 라이브 입찰 화면" width="540" height="1200" loading="lazy" decoding="async">
-                        <span>라이브 입찰</span>
-                      </a>
-                      <a href="./assets/projects/dib/winning-notice.webp" aria-label="dib 낙찰 안내 화면 크게 보기">
-                        <img src="./assets/projects/dib/winning-notice.webp" alt="낙찰 금액과 등록 카드의 결제를 안내하는 화면" width="540" height="1200" loading="lazy" decoding="async">
-                        <span>낙찰 안내</span>
-                      </a>
-                    </div>
-                  </figure>
-                </section>
-                <section>
-                  <div>
-                    <h5 class="intro-heading">상품과 거래 위험 확인</h5>
-                    <p class="detail-text">거래 제한 품목을 확인하고, AI가 <strong>상품명·설명·사진을 함께 검토</strong>합니다. 판단이 어려운 상품은 관리자가 검수 사유를 보고 승인하거나 반려합니다. 경매 중에는 입찰 기록에서 이상 징후를 찾습니다.</p>
-                  </div>
-                  <figure class="walkthrough-media" aria-label="dib에서 상품 정보를 검토하고 필요한 경우 관리자가 확인하는 처리 흐름">
-                    <div class="workflow-diagram">
-                      <span class="workflow-node">상품명·설명·사진</span>
-                      <span class="workflow-arrow" aria-hidden="true">↓</span>
-                      <span class="workflow-node">AI 검토</span>
-                      <span class="workflow-branch">검토가 필요한 상품</span>
-                      <strong class="workflow-node workflow-result">관리자 승인·반려</strong>
-                    </div>
-                  </figure>
+                  <h5 class="intro-heading case-heading">조회 최적화와 캐시 일관성</h5>
+                  <p class="detail-text"><strong>문제:</strong> 반복 조회로 인한 DB 부하와 캐시에 이전 경매 정보가 남는 문제가 있었습니다.</p>
+                  <p class="detail-text"><strong>해결:</strong> 경매 현황을 <strong>Redis에 캐싱</strong>하고, <strong>입찰·상태 변경 후 DB 기준으로 갱신</strong>했습니다. Redis 장애 시에는 DB 조회로 응답하도록 구성했습니다.</p>
                 </section>
               </div>
             </section>
@@ -572,7 +522,7 @@
               <p class="detail-text">팀장으로 서비스 기획을 진행하고, <strong>실시간 입찰·라이브 경매 백엔드 개발</strong>을 맡았습니다.</p>
               <dl class="detail-fields">
                 <dt>기획</dt>
-                <dd>상품을 확인하고 입찰한 뒤 낙찰과 결제로 이어지는 경매 서비스의 이용 흐름을 기획했습니다.</dd>
+                <dd>상품을 확인하고 입찰한 뒤 낙찰과 결제로 이어지는 경매 서비스의 이용 흐름을 기획했습니다. 특히 <strong>경매 정합성과 실시간 처리를 뒷받침할 인프라 구조를 설계·기획하는 데 가장 많은 시간을 썼습니다.</strong></dd>
                 <dt>경매 백엔드</dt>
                 <dd><strong>구매자가 라이브 방송을 보면서 입찰에 참여하는 백엔드</strong>를 개발했습니다. 실시간 입찰과 라이브 경매 기능을 담당했습니다.</dd>
               </dl>
